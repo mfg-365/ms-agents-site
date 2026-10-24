@@ -269,8 +269,8 @@
     "An eligible Microsoft 365 base license. For the list of eligible base licenses, see Understand licensing requirements for Microsoft Copilot",
     "A Microsoft Copilot license. 20 hours of interpretation is included per user per month with a Microsoft Copilot license. Access beyond the hours included is subject to available capacity",
     "For information on how to acquire Microsoft Copilot licenses, see Where can I get Microsoft Copilot?",
-    "Speech Recognition (ST)- Converts spoken language into English text",
-    "Machine translation (MT)- Translates English text into the selected languages"
+    "Or a Teams Rooms Pro license. For Teams Rooms devices, a Teams Rooms Pro license is required in place of the Microsoft Copilot license",
+    "20 hours of interpretation is included per user per month with a Microsoft Teams Rooms Pro license"
    ],
    "limitations": [
     "Some spoken languages can be recognized by Interpreter, but interpretation accuracy isn't guaranteed",
@@ -691,7 +691,7 @@
    ],
    "highlights": [
     "Application integration: Customize and configure your Word and PowerPoint implementations to let users access your Writing Coach from within those applications",
-    "A working knowledge of how to build agents with Microsoft 365 Copilot",
+    "A working knowledge of how to build agents in Agent Builder",
     "An understanding of how to write effective instructions for declarative agents",
     "Help transform casual text and narratives into formal documents, such as instructions and whitepapers",
     "Offer specific suggestions to help adjust the tone or style of a document, or make it easier to translate a document into other languages",
@@ -730,7 +730,7 @@
    "highlights": [
     "Personalized career roadmapping that includes detailed career development plans and actionable advice based on the user's role, skills, and career aspirations",
     "Holistic career support, including guidance on career transitions, performance improvement, and strategic networking",
-    "A working knowledge of how to build agents with Microsoft 365 Copilot",
+    "A working knowledge of how to build agents in Agent Builder",
     "An understanding of how to write effective instructions for declarative agents",
     "Comprehensive skill gap analysis to identify target areas for growth and recommendations for tailored learning opportunities",
     "Integrating with your HR and Talent Management Systems: Provide more helpful and personalized responses by connecting the agent to internal HR databases or talent management systems"
@@ -809,7 +809,7 @@
     "Concrete prompt examples, with step-by-step explanations, to help users understand and apply AI prompt engineering best practices",
     "Prompt libraries: Add connectors to pull from prompt repositories across your organization to enable and encourage prompt sharing and collaborative learning about how to write more effective prompts",
     "Interacting with the agent: Agents created with this template are designed to answer one question at time. For best results, users shouldn't ask multiple or compound questions in a single prompt",
-    "A working knowledge of how to build agents with Microsoft 365 Copilot",
+    "A working knowledge of how to build agents in Agent Builder",
     "An understanding of how to write effective instructions for declarative agents"
    ],
    "limitations": []
@@ -843,7 +843,7 @@
    "scenarios": [],
    "highlights": [
     "Provide AI-driven brainstorming through a guided dialogue and creative exercises to help users effectively develop and refine their ideas",
-    "A working knowledge of how to build agents with Microsoft 365 Copilot",
+    "A working knowledge of how to build agents in Agent Builder",
     "An understanding of how to write effective instructions for declarative agents",
     "Customize agendas and exercises for brainstorming sessions based on user input to ensure engaging and productive brainstorming sessions",
     "Scope your agent to specific materials: Connect a SharePoint site or files containing the specific materials you want your agent to work from",
@@ -1006,23 +1006,24 @@
    "icon": "scales",
    "accent": "pink",
    "overview": [
-    "You need to be part of the Frontier program to get early access to Legal Agent for Word. Frontier connects you directly with Microsoft's latest AI innovations. Frontier previews are subject to the existing preview terms of your customer agreements. As these features are still in development, their availability and capabilities may change over time.",
-    "If the Legal Agent isn't available in Copilot for Word, ensure that the admin account is also enrolled in Frontier (Copilot -> Settings -> Frontier).",
-    "Legal Agent is available in Microsoft Copilot for Word desktop. Legal professionals can use the agent to summarize, understand, redline and review legal documents.",
-    "The legal agent currently works on desktop versions of Word for Microsoft Copilot Frontier customers."
+    "Microsoft offers first-party legal plugins that match legal professionals' real-life workflows. Armed with these capabilities, Copilot can help legal professionals understand, summarize, draft, redline, review legal documents and more. These plugins are available in Copilot in Word and Cowork for all Microsoft 365 Copilot commercial subscribers.",
+    "Legal plugins are available for Copilot in Word desktop and Cowork. Before you begin, make sure you have an active Microsoft 365 Copilot commercial license.",
+    "The legal plugin is enabled by default in Word desktop. When the plugin is enabled, Copilot can use legal skills to complete legal tasks in Word. Copilot automatically detects when you have a legal document open and uses legal skills to respond to your query.",
+    "Copilot will use its legal skills to respond to your query. Note: Copilot will tend to use legal skills for the rest of your chat."
    ],
-   "scenarios": [],
+   "scenarios": [
+    "@Draft-new-contract draft a new agreement using this precedent",
+    "Continue @Draft-new-contract , display the placeholders that I need to fill in"
+   ],
    "highlights": [
-    "Legal Agent will open in a new task pane in Word. You're now ready to use the Legal Agent!",
-    "Within the chat input, click the ⁠+⁠ button",
-    "View the agent's answer. You can see the agent's answer stream back to you after a few seconds. The agent will give you periodic updates on its progress while it's working",
-    "The agent will work out on whether to give an answer or to generate edits",
-    "Add your playbook document. You can add it from your computer or from SharePoint. This must be a .docx file",
-    "The agent will start reviewing the document against each topic in your skill, using the rules and example clauses to guide its review"
+    "Copilot can automatically detect whether the document you're working on requires legal skills",
+    "Check Copilot's work. Each response comes with numbered citations. The citations are clickable; clicking them highlights the areas of the document Copilot referenced when generating its answer",
+    "Add documents: Click Upload images and files to add documents from your computer",
+    "Press the send button. Copilot will reason over your open document, as well as any other documents added to the chat when answering your query",
+    "Accept or dismiss the changes. To insert Copilot's suggested edits into the document, click the \"Accept\" button. The changes will be inserted into the document as tracked changes",
+    "Tell Copilot to use the review skill by typing something like the following into the chat input: \"Review this contract using a playbook.\""
    ],
-   "limitations": [
-    "Gray topics are not relevant to the document"
-   ]
+   "limitations": []
   },
   {
    "id": "employee-self-service",
@@ -1196,31 +1197,29 @@
     {
      "label": "Learn article",
      "url": "https://learn.microsoft.com/en-us/viva/engage/ai-technology-with-viva-engage/agents-community-network-deployment-config?wt.mc_id=agentshub_Learn_webpage_cnl",
-     "summary": "The agents in communities feature acts as a community member to answer questions, engage members, and refer to resources from your community."
+     "summary": "Community Agent in communities acts as a community member to answer questions, engage members, and refer to resources from your community."
     }
    ],
    "icon": "people",
    "accent": "pink",
    "overview": [
-    "The agents in communities feature acts as a community member to answer questions, engage members, and refer to resources from your community.",
+    "Community Agent in communities acts as a community member to answer questions, engage members, and refer to resources from your community.",
     "Launching in Public Preview today, Microsoft 365 Copilot can give every Engage community its own agent, grounded in the conversations and content that matter...",
-    "The agents in communities feature is in public preview. Features in preview may change before general availability release .",
-    "Agents in Engage communities are AI-powered assistants designed to help answer questions from community members. In a community, the agent refers to past conversations and community SharePoint resources to generate responses to unanswered questions. The agent helps community members get timely, accurate information and helps reduce duplicate questions. Agents save valuable time for community admins and experts by finding past threads and information sources, and drafting responses."
+    "Community Agent is an AI agent for Viva Engage communities. It helps community admins and experts answer questions, especially ones that come up repeatedly. It searches community conversations, the community's connected SharePoint library, and additional SharePoint sites, libraries, or public websites added by an admin. It uses the information it finds to draft answers. Posted answers appear as replies to the original questions, where other community members can find and use them.",
+    "After setup, Community Agent appears in the Agents section on the right side of the community page. Hover over its icon to see its status, capabilities, and knowledge sources."
    ],
    "scenarios": [],
    "highlights": [
-    "Turn on the Community agent preview toggle",
-    "Every 15–20 minutes, the agent scans its assigned community for up to three unanswered questions",
-    "It skips questions with a Best or Verified answer, or are older than 14 days",
-    "If confidence is low or review is enabled, admins or experts must approve the response before posting",
-    "The agent grounds its answers in: The community's SharePoint site and library, plus any SharePoint sites added",
-    "Posts, comments, and replies in the community"
+    "Turn on the Community Agent preview toggle",
+    "If prompted, select Grant access . The community's Microsoft 365 group is added as a site visitor with Read permissions only. A site admin can remove this access at any time",
+    "The preview release supports SharePoint team and communication sites only",
+    "When a question is posted, Community Agent checks whether it can answer it",
+    "It skips questions with a Best or Verified answer, or questions older than 14 days",
+    "Use the time period dropdown to view analytics for the last 7 days , 28 days , 90 days , or 12 months"
    ],
    "limitations": [
-    "If no relevant grounding content is available, the agent doesn't respond",
-    "Restricted content discovery for SharePoint isn't supported",
-    "Advanced SharePoint features (for example, Information Barriers, Data Loss Prevention, Conditional Access, and Information Rights Management) aren't supported for SharePoint sites at launch",
-    "Audit logs for agent administration aren't available yet and are planned for general availability"
+    "If it finds no relevant information in its sources, it doesn't respond",
+    "Read the draft and check its sources. You can also expand Reasoning to see how the agent arrived at the answer. This reasoning isn't included in the posted answer"
    ]
   },
   {
@@ -1344,21 +1343,20 @@
     "This article explains how to use, edit, and extend evaluation criteria, including best practices to create clear and actionable instructions. Learn how to use built-in criteria, customize evaluation plans, and optimize quality assessments for your organization.",
     "As a Quality Evaluator, you can use or copy the out-of-the-box evaluation criteria, create a new evaluation criteria, and edit published evaluation criteria.",
     "Refer to the [limitations] and Best practices for evaluation criteria when you create evaluation criteria.",
-    "Section weight (%) : Assign a weight to the evaluation criteria. The total weight across sections must equal 100%."
+    "Turn on the Allow scoring for question toggle to define weights per question within a section."
    ],
    "scenarios": [],
    "highlights": [
+    "Complete prerequisites to use knowledge sources in evaluation criteria",
+    "Save and publish the evaluation criterion",
     "Section weight (%) : Assign a weight to the evaluation criteria. The total weight across sections must equal 100%",
     "Add question-level instructions : Enter instructions for the question, if any. Instructions help generate evaluation answers and improve accuracy",
     "Get real-time insights Empower service representatives with sentiment analysis, translations, transcriptions, and AI-recommended knowledge articles",
-    "Collaborate live in Teams Bring together experts who resolved similar cases to collaborate in Microsoft Teams for quicker issue resolution. Learn more about Teams",
-    "Provide AI-powered chatbots Resolve customer issues in real time with intelligent, conversational, generative AI-powered bots. Learn more about Dynamics 365 Contact Center",
-    "Self-serve with automation Increase productivity by automating routine tasks as well as complex transactions. Learn more about Dynamics 365 Contact Center"
+    "Collaborate live in Teams Bring together experts who resolved similar cases to collaborate in Microsoft Teams for quicker issue resolution. Learn more about Teams"
    ],
    "limitations": [
     "AI agent mode : All questions must be AI-enabled. Manual editing isn't allowed",
-    "The combined weight of all questions in a section can't exceed the section's assigned weight",
-    "Selecting an incorrect option doesn't reduce the score. There are no penalties"
+    "The combined weight of all questions in a section can't exceed the section's assigned weight"
    ]
   },
   {
@@ -1857,5 +1855,5 @@
    "limitations": []
   }
  ],
- "enriched": "2026-09-26T19:05:46.529Z"
+ "enriched": "2026-10-24T02:20:44.710Z"
 }
