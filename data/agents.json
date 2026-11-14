@@ -158,7 +158,8 @@
    "icon": "chart",
    "accent": "teal",
    "overview": [
-    "The Microsoft Copilot Analyst agent is an AI-powered assistant for data analysis. The Analyst agent is like having a skilled data analyst on hand to help you make sense of data from multiple sources without requiring advanced expertise."
+    "The Microsoft Copilot Analyst agent is an AI-powered assistant for data analysis. The Analyst agent is like having a skilled data analyst on hand to help you make sense of data from multiple sources without requiring advanced expertise.",
+    "Home , the new starting point in Copilot where Chat and Cowork come together, is still rolling out, so what you see in the Copilot app might be different from what this article describes."
    ],
    "scenarios": [
     "Save time: You don't have to look through thousands of rows of data or multiple files like Excel spreadsheets, CSV files, databases, or others and then try to consolidate that data for analysis. Analyst does it for you!"
@@ -1334,29 +1335,30 @@
     {
      "label": "Learn article",
      "url": "https://go.microsoft.com/fwlink/?linkid=2339716&clcid=0x409&culture=en-us&country=us",
-     "summary": "Learn how to use, edit, and extend evaluation criteria to assess cases and conversations effectively in Dynamics 365 Customer Service and Dynamics 365 Contact Center."
+     "summary": "Learn how to create, edit, extend, and test evaluation criteria for quality evaluations in Dynamics 365 Customer Service and Dynamics 365 Contact Center."
     }
    ],
    "icon": "gauge",
    "accent": "teal",
    "overview": [
-    "This article explains how to use, edit, and extend evaluation criteria, including best practices to create clear and actionable instructions. Learn how to use built-in criteria, customize evaluation plans, and optimize quality assessments for your organization.",
+    "Evaluation criteria define the questions, instructions, and scoring that you use to assess cases and conversations in Dynamics 365 Customer Service and Dynamics 365 Contact Center.",
     "As a Quality Evaluator, you can use or copy the out-of-the-box evaluation criteria, create a new evaluation criteria, and edit published evaluation criteria.",
-    "Refer to the [limitations] and Best practices for evaluation criteria when you create evaluation criteria.",
+    "Refer to the limitations and instructions for evaluation criteria when you create evaluation criteria.",
     "Turn on the Allow scoring for question toggle to define weights per question within a section."
    ],
    "scenarios": [],
    "highlights": [
     "Complete prerequisites to use knowledge sources in evaluation criteria",
-    "Save and publish the evaluation criterion",
     "Section weight (%) : Assign a weight to the evaluation criteria. The total weight across sections must equal 100%",
     "Add question-level instructions : Enter instructions for the question, if any. Instructions help generate evaluation answers and improve accuracy",
+    "AI assisted mode : At least one question must be AI-enabled. This requirement applies to both on-demand evaluations and evaluation plans",
     "Get real-time insights Empower service representatives with sentiment analysis, translations, transcriptions, and AI-recommended knowledge articles",
     "Collaborate live in Teams Bring together experts who resolved similar cases to collaborate in Microsoft Teams for quicker issue resolution. Learn more about Teams"
    ],
    "limitations": [
     "AI agent mode : All questions must be AI-enabled. Manual editing isn't allowed",
-    "The combined weight of all questions in a section can't exceed the section's assigned weight"
+    "The combined weight of all questions in a section can't exceed the section's assigned weight",
+    "Selecting an incorrect option doesn't reduce the score. There are no penalties"
    ]
   },
   {
@@ -1855,5 +1857,5 @@
    "limitations": []
   }
  ],
- "enriched": "2026-10-31T03:49:50.626Z"
+ "enriched": "2026-11-14T01:02:55.153Z"
 }
