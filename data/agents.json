@@ -209,16 +209,17 @@
    ],
    "scenarios": [
     "@Facilitator, create a BRD based on this meeting for the executive review",
+    "@Facilitator, Create a product planning PowerPoint deck based on last two meetings for executive review",
     "@Facilitator, here's the agenda: introductions (5 minutes), product discussion (25 minutes).⁠",
     "@Facilitator, add 'Strategy review' to the agenda for 15 minutes.⁠"
    ],
    "highlights": [
     "Word document creation in meeting or post meeting, for example \"@Facilitator, create a BRD based on this meeting for the executive review\"",
     "Licensed users can interact with the agent by mentioning it in the chat, for example \"@Facilitator add these topics to the agenda…\"",
+    "PowerPoint deck creation in meeting or post meeting, for example \"@Facilitator, Create a product planning PowerPoint deck based on last two meetings for executive review\"",
     "Unlicensed users can see Facilitator's notes in meetings",
     "Facilitator only supports the languages listed at Supported languages for Microsoft Copilot",
-    "Frequently asked questions about Facilitator in Microsoft Teams",
-    "Ask Facilitator to help manage your tasks by @mentioning Facilitator to create, update, or query for tasks related to that meeting"
+    "Frequently asked questions about Facilitator in Microsoft Teams"
    ],
    "limitations": [
     "Only licensed users can initiate Facilitator. Unlicensed users can't prompt Facilitator, but they can see others' prompts to Facilitator and Facilitator's responses",
@@ -266,16 +267,18 @@
    ],
    "scenarios": [],
    "highlights": [
+    "Multilingual speech recognition can be turned on independently of Interpreter by the organizer in the meeting options",
     "Interpreter settings will persist across future meetings",
     "An eligible Microsoft 365 base license. For the list of eligible base licenses, see Understand licensing requirements for Microsoft Copilot",
     "A Microsoft Copilot license. 20 hours of interpretation is included per user per month with a Microsoft Copilot license. Access beyond the hours included is subject to available capacity",
     "For information on how to acquire Microsoft Copilot licenses, see Where can I get Microsoft Copilot?",
-    "Or a Teams Rooms Pro license. For Teams Rooms devices, a Teams Rooms Pro license is required in place of the Microsoft Copilot license",
-    "20 hours of interpretation is included per user per month with a Microsoft Teams Rooms Pro license"
+    "Or a Teams Rooms Pro license. For Teams Rooms devices, a Teams Rooms Pro license is required in place of the Microsoft Copilot license"
    ],
    "limitations": [
+    "VoiceSimulationDisabled : Hides the Simulate my voice option in Interpreter settings so users can't select voice simulation",
     "Some spoken languages can be recognized by Interpreter, but interpretation accuracy isn't guaranteed",
-    "Interpreter isn't currently supported in ad-hoc meetings, meetings using Microsoft Teams Rooms with personal devices, town halls, webinars, or Teams Free meetings"
+    "Interpreter isn't currently supported in ad-hoc meetings, meetings using Microsoft Teams Rooms with personal devices, town halls, webinars, or Teams Free meetings",
+    "Participants can listen on Teams desktop or mobile. Mobile participants can't turn it on"
    ]
   },
   {
@@ -549,7 +552,8 @@
    "scenarios": [],
    "highlights": [
     "Create, update, and manage your tasks and plans",
-    "Take action on tasks without switching apps or losing context"
+    "Take action on tasks without switching apps or losing context",
+    "Schedule task catch-up, and Copilot memory"
    ],
    "limitations": []
   },
@@ -1245,16 +1249,16 @@
     {
      "label": "Learn article",
      "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/admin-km-agent?tabs=case",
-     "summary": "Learn how to manage the Customer Knowledge Management Agent to autonomously create knowledge articles from cases and related communications."
+     "summary": "Use Customer Knowledge Management Agent to draft, update, and publish knowledge articles from cases. Learn how to configure the classic experience."
     }
    ],
    "icon": "book",
    "accent": "blue",
    "overview": [
-    "Customer Knowledge Management Agent lets you autonomously turn cases and case-related conversations, emails, and notes into knowledge articles that can support your contact center operations.",
-    "You enabled Copilot to access Dynamics 365 knowledge base. You can utilize the internal knowledge base resources only for generating responses. Learn more in Configure knowledge sources .",
-    "If you have issues configuring connection references from the Customer Knowledge Management Agent page, you can do a manual setup. Follow the steps provided in Connection references for Customer Knowledge Management Agent flow .",
-    "You can harvest knowledge articles from cases, conversation summaries associated to the cases, emails, notes, and conversations. For cases and conversations, select from the options in the following sections as required for Customer Knowledge Management Agent."
+    "Use Customer Knowledge Management Agent to draft, update, and publish knowledge articles from cases. Learn how to configure the classic experience.",
+    "Customer Knowledge Management Agent helps you autonomously turn cases, conversations, and custom record types into knowledge articles that support your contact center operations.",
+    "If you're using the new experience, go to Set up Customer Knowledge Management Agent .",
+    "You enabled Copilot to access Dynamics 365 knowledge base. You can use the internal knowledge base resources only for generating responses. Learn more in Configure knowledge sources ."
    ],
    "scenarios": [],
    "highlights": [
@@ -1262,7 +1266,7 @@
     "Dynamics 365 knowledge management is configured",
     "Add record types for which you want to turn on knowledge management",
     "Get real-time insights Empower service representatives with sentiment analysis, translations, transcriptions, and AI-recommended knowledge articles",
-    "You enabled Copilot to access Dynamics 365 knowledge base. You can utilize the internal knowledge base resources only for generating responses. Learn more in Configure knowledge sources",
+    "You enabled Copilot to access Dynamics 365 knowledge base. You can use the internal knowledge base resources only for generating responses. Learn more in Configure knowledge sources",
     "For cases, go to the Case tab, and in the Real-time creation section, select the Let Copilot use information from current case to create knowledge articles option"
    ],
    "limitations": []
@@ -1297,8 +1301,8 @@
    "overview": [
     "Intent-based suggestions help you handle cases and customer conversations with ease. The intent agent analyzes your organization's historical support interactions to provide real-time context and intelligent guidance throughout the conversation. You can quickly understand customer needs, ask the right questions, and deliver accurate solutions - all while reducing manual typing and handling time.",
     "If the customer answers a question before the agent suggests a question, the agent recognizes that the question is answered and moves on to the next question.",
-    "The agent also provides next best actions in the case experience, so you can take recommended actions - such as reviewing a response or resolving a case - directly from the Copilot pane.",
-    "When active conversations aren't there, the agent displays the \"Suggestions unavailable\" message on the card."
+    "For Contact Center workspace, learn more in Use Copilot suggestions and guidance in Contact Center workspace . The workflows in this article describe Copilot Service workspace.",
+    "The agent also provides next best actions in the case experience, so you can take recommended actions - such as reviewing a response or resolving a case - directly from the Copilot pane."
    ],
    "scenarios": [],
    "highlights": [
@@ -1342,7 +1346,7 @@
    "accent": "teal",
    "overview": [
     "Evaluation criteria define the questions, instructions, and scoring that you use to assess cases and conversations in Dynamics 365 Customer Service and Dynamics 365 Contact Center.",
-    "As a Quality Evaluator, you can use or copy the out-of-the-box evaluation criteria, create a new evaluation criteria, and edit published evaluation criteria.",
+    "As a Quality Admin or Quality Manager, you can use or copy the out-of-the-box evaluation criteria, create new evaluation criteria, and edit published evaluation criteria. Quality Evaluators can view evaluation criteria but can't create or edit them. Learn more in Quality management security roles .",
     "Refer to the limitations and instructions for evaluation criteria when you create evaluation criteria.",
     "Turn on the Allow scoring for question toggle to define weights per question within a section."
    ],
@@ -1395,7 +1399,7 @@
    ],
    "scenarios": [],
    "highlights": [
-    "Your administrator has Set up Case Management Agent to create and update cases",
+    "Your administrator has set up Case Management Agent to create and update cases",
     "Collaborate live in Teams Bring together experts who resolved similar cases to collaborate in Microsoft Teams for quicker issue resolution. Learn more about Teams",
     "Find coaching opportunities Detect emerging trends and identify improvements across support topics, service representative/customer interactions, and knowledge management",
     "Predict and plan staffing levels Plan for the right level of staffing based on seasonality, predicted number of cases, and conversational volume with the forecast report feature",
@@ -1814,9 +1818,9 @@
    "accent": "teal",
    "overview": [
     "An admin must enable and set up the Approvals feature of the Time and Expense Agent by following the steps in Set up the Approvals Agent using the Dynamics 365 Agent Deployment Tool (preview) . After the feature is correctly set up, enable the agent by selecting Enable Time and Expense Agent in the Feature Control field on the Project Parameters page.",
+    "Use policy authoring to analyze policy text with AI and review recommended changes that can improve the Approvals Agent's effectiveness. Review the revised policy before applying it through the existing policy document setup. Learn more in Set up and use policy authoring for the Approvals Agent (preview) .",
     "You can also control which projects the agent reviews. On each project, the Use approvals agent to review entries flag determines whether the agent receives time, expense, and material entries linked to that project for classification. To set the default for newly created projects, use the Automatically use approvals agent for new projects option on the Project Parameters page. This option sets the project-level flag to Yes or No when a project is created. This option lets you scope agent review to specific projects rather than applying it across every project in the environment.",
-    "When a user submits a time, expense, or material record for approval in an environment where the agent is enabled and policy documents are uploaded, the record goes into a queue for classification by the agent. For each record that the agent classifies, it creates a new record that contains its classification decision. To view the list of records that the agent classified, select Approvals Agent in the left pane to open the Time entries reviewed by Agent page.",
-    "You can also use the menu to set the mode of the agent to either Classify or Classify and auto approve . In Classify mode, the project manager must manually approve records that are marked as Ready for approval . In Classify and auto approve mode, the agent automatically processes records that are marked as Ready for approval for approval."
+    "When a user submits a time, expense, or material record for approval in an environment where the agent is enabled and policy documents are uploaded, the record goes into a queue for classification by the agent. For each record that the agent classifies, it creates a new record that contains its classification decision. To view the list of records that the agent classified, select Approvals Agent in the left pane to open the Time entries reviewed by Agent page."
    ],
    "scenarios": [],
    "highlights": [
@@ -1857,5 +1861,5 @@
    "limitations": []
   }
  ],
- "enriched": "2026-11-14T01:02:55.153Z"
+ "enriched": "2026-12-14T14:22:33.371Z"
 }
